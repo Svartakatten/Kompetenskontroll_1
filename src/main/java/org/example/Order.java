@@ -4,7 +4,7 @@ import java.util.*;
 
 /**
  * Representerar en kundorder i systemet.
- *
+ * --
  * Denna record innehåller information om en unik transaktion, de produkter som ingår,
  * och namnet på kunden som gjorde beställningen.
  *

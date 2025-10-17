@@ -2,7 +2,7 @@ package org.example;
 
 /**
  * Representerar en produkt som är tillgänglig i systemet.
- *
+ * --
  * Denna record innehåller grundläggande information om produkten, såsom
  * dess unika identifierare, namn, kategori och pris.
  *
